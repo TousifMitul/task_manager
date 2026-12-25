@@ -39,13 +39,12 @@ class _AddNewState extends State<AddNew> {
                   SizedBox(height: 8),
                   TextFormField(
                     controller: _titleController,
-
                     decoration: InputDecoration(hintText: 'Title'),
                     validator: (String? value) {
                       if (value?.trim().isEmpty ?? true) {
                         return 'Please enter a title';
                       }
-                      return null; 
+                      return null;
                     },
                   ),
                   TextFormField(
